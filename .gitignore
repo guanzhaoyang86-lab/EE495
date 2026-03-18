@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+.mplconfig/
+.cache/
+
+results/*
+!results/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep

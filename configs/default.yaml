@@ -1,0 +1,36 @@
+seed: 42
+
+data:
+  train_path: data/processed/train.npz
+  val_path: data/processed/val.npz
+  test_path: data/processed/test_in.npz
+  test_ood_path: data/processed/test_ood.npz
+
+model:
+  hidden_dim: 64
+  num_layers: 3
+
+training:
+  device: auto
+  epochs: 120
+  batch_size: 20
+  lr: 0.001
+  weight_decay: 0.000001
+  grad_clip: 1.0
+  lambda_traj: 1.0
+  lambda_vf: 0.2
+  lambda_pr: 0.1
+  omega_t: 1.0
+  omega_r: 1.0
+  max_events: 8
+  poincare_loss_mode: global_k
+  log_every: 10
+  early_stopping_patience: 40
+  min_delta: 0.000001
+
+eval:
+  plot_num_samples: 4
+
+paths:
+  checkpoint_dir: checkpoints
+  result_dir: results
